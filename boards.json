@@ -1,0 +1,45 @@
+[
+  {
+    "id": "c58c1162-3009-494b-8c61-2097ebc4fbfa",
+    "title": "Hyderabad Tech Conference",
+    "venue": "\tGrand Hall, Hyderabad",
+    "cues": [
+      {
+        "name": "\tOpening Remarks",
+        "time": "\t09:30",
+        "owner": "\tEvent Host",
+        "notes": "\tCheck microphone before starting",
+        "done": true
+      },
+      {
+        "name": "\tKeynote Speech",
+        "time": "10:00",
+        "owner": "\tGuest Speaker",
+        "notes": "\tPrepare presentation",
+        "done": false
+      },
+      {
+        "name": "\tProduct Demo",
+        "time": "10:30",
+        "owner": "\tDemo Team",
+        "notes": "\tCheck demo equipment",
+        "done": false
+      },
+      {
+        "name": "\tQ&A Session",
+        "time": "11:00",
+        "owner": "\tModerator",
+        "notes": "\tCollect audience questions",
+        "done": false
+      },
+      {
+        "name": "\tClosing Remarks",
+        "time": "11:30",
+        "owner": "\tEvent Host",
+        "notes": "\tThank attendees",
+        "done": false
+      }
+    ],
+    "updated": "2026-12-28T16:37:32.678Z"
+  }
+]
